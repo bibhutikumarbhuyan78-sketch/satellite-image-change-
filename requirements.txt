@@ -1,0 +1,6 @@
+torch
+torchvision
+flask
+numpy
+pillow
+scipy
